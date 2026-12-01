@@ -1,0 +1,7 @@
+train: images/train
+val: images/val
+names:
+  0: rock
+  1: scissors
+  2: paper
+
